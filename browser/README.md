@@ -30,7 +30,8 @@ phones can reach it, then share **one link**.
 > **Install trust:** the guide's Android "Install" buttons point at this repo's **GitHub raw**
 > URLs (same as `@downloadURL`/`@updateURL`). Nginx on the guide host allowlists only
 > `index.html` + bookmarklet `.txt` files — probes, sources, and `.user.js` return 404 so the
-> tunnel is not a mutable userscript CDN. Optional LAN port `8551` is commented out in compose;
+> tunnel is not a mutable userscript CDN. The one exception is the pre-rename path
+> `/safeway-clip-all.user.js`, which 301s to the current GitHub raw script so old installs upgrade. Optional LAN port `8551` is commented out in compose;
 > uncomment if you need LAN access without the tunnel.
 
 ## Userscript (recommended — Firefox desktop + Firefox Android)
