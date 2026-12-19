@@ -9,7 +9,7 @@
 # Optional LAN port: uncomment the web.ports block (or use a compose override).
 services:
   web:
-    image: nginx:1.27-alpine
+    image: nginx:1.30-alpine
     container_name: coupon-clipper-web
     restart: unless-stopped
     volumes:
@@ -19,7 +19,7 @@ services:
     #   - "8551:80"   # optional LAN access; tunnel is enough for family phones
 
   cloudflared:
-    image: cloudflare/cloudflared:2025.2.1
+    image: cloudflare/cloudflared:2026.12.2
     container_name: coupon-clipper-tunnel
     restart: unless-stopped
     command: tunnel --no-autoupdate run
