@@ -1,0 +1,5 @@
+# Target's public web-client keys (served to every visitor in window.__CONFIG__); not credentials, not rotatable by us
+065bcc78bfb2e28b4abfe4ca96cfe7a43d9d5323:browser/clip-all-coupons-target.user.js:generic-api-key:41
+065bcc78bfb2e28b4abfe4ca96cfe7a43d9d5323:browser/clip-all-coupons-target.user.js:generic-api-key:42
+065bcc78bfb2e28b4abfe4ca96cfe7a43d9d5323:browser/target-bookmarklet.src.js:generic-api-key:17
+065bcc78bfb2e28b4abfe4ca96cfe7a43d9d5323:browser/target-bookmarklet.src.js:generic-api-key:18
